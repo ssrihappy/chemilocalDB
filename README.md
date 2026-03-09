@@ -87,6 +87,9 @@ The reagent database is an Excel file (`.xlsx`) with the following structure sta
 | Molecule Images  | RDKit `MolToImage` (server-side)    |
 | Database         | Excel (.xlsx) via openpyxl          |
 
+## Exe download
+https://drive.google.com/file/d/1ueaHpYfxIfSze18C6S-bWFm6OPZIL4-p/view?usp=drive_link
+
 ---
 
 ## License
